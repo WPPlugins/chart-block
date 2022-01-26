@@ -118,6 +118,14 @@
             "type": "string",
             "default": "#666"
         },
+        "isGridLineX": {
+            "type": "boolean",
+            "default": true
+        },
+        "isGridLineY": {
+            "type": "boolean",
+            "default": true
+        },
         "gridLineColor": {
             "type": "string",
             "default": "#0000001a"
@@ -175,6 +183,6 @@
             "preview": true
         }
     },
-    "editorScript": "file:./dist/editor.js",
-    "style": "file:./dist/style.css"
+    "editorScript": "file:dist/editor.js",
+    "script": "file:dist/script.js"
 }
