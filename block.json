@@ -57,8 +57,11 @@
                             "#9966ff",
                             "#ff9f40"
                         ],
-                        "borderWidth": 2,
                         "tension": 0.4,
+                        "borderWidth": 2,
+                        "hoverBorderWidth": 2,
+                        "pointRadius": 3,
+                        "pointHoverRadius": 4,
                         "pointStyle": "triangle"
                     },
                     {
@@ -87,8 +90,11 @@
                             "#9966ff",
                             "#ff9f40"
                         ],
-                        "borderWidth": 2,
                         "tension": 0.4,
+                        "borderWidth": 2,
+                        "hoverBorderWidth": 2,
+                        "pointRadius": 3,
+                        "pointHoverRadius": 4,
                         "pointStyle": "circle"
                     }
                 ]

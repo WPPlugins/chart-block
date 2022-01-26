@@ -4,7 +4,7 @@ Donate link: https://gum.co/wpdonate/
 Tags: block, chart, charts, chart block, Gutenberg block
 Requires at least: 5.0+
 Tested up to: 5.8.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -98,20 +98,30 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Screenshots ==
 
-1. Chart Settings
-2. Default Layout
-3. Second Layout
-4. Third Layout
-5. Forth Layout
+1. Line Chart
+2. Bar Chart with Subtitle
+3. Pie Chart with Text, Background and Grid line color
+4. Rader Chart without Title
+5. Doughnut Chart
+6. Polar Area Chart
+7. Chart Settings
 
 
 == Changelog ==
+
+= 1.0.1 =
+* Add option to change point size
+* Fix border size when hover
 
 = 1.0.0 =
 * Initial Release
 
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+* Add option to change point size
+* Fix border size when hover
 
 = 1.0.0 =
 * Initial Release

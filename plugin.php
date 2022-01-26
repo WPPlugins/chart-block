@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Chart Block
  * Description: Represent your data by symbols, such as bars, lines, or pie charts.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.0' );
+define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.1' );
 define( 'BCHART_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Generate Styles
@@ -85,8 +85,11 @@ class BChartBlock{
                     'data' => array( 3, 9, 10, 16, 14, 16 ),
                     'backgroundColor' => array( '#ff638433', '#36a28733', '#ffce5633', '#4bc0c033', '#9966ff33', '#ff9f4033' ),
                     'borderColor' => array( '#ff6384', '#36a287', '#ffce56', '#4bc0c0', '#9966ff', '#ff9f40' ),
-                    'borderWidth' => 2,
                     'tension' => 0.3,
+                    'borderWidth' => 2,
+                    'hoverBorderWidth' => 2,
+                    'pointRadius' => 3,
+                    'pointHoverRadius' => 4,
                     'pointStyle' => 'triangle'
                 ),
                 array(
@@ -94,8 +97,11 @@ class BChartBlock{
                     'data' => array( 5, 7, 12, 14, 13, 17 ),
                     'backgroundColor' => array( '#ff638433', '#36a28733', '#ffce5633', '#4bc0c033', '#9966ff33', '#ff9f4033' ),
                     'borderColor' => array( '#ff6384', '#36a287', '#ffce56', '#4bc0c0', '#9966ff', '#ff9f40' ),
-                    'borderWidth' => 2,
                     'tension' => 0.3,
+                    'borderWidth' => 2,
+                    'hoverBorderWidth' => 2,
+                    'pointRadius' => 3,
+                    'pointHoverRadius' => 4,
                     'pointStyle' => 'circle'
                 )
             )
@@ -118,8 +124,8 @@ class BChartBlock{
         $jsonData = json_encode( array( 'data' => $data, 'type' => $type ?? 'line', 'textColor' => $textColor ?? '#666', 'gridLineColor' => $gridLineColor ?? '#0000001a', 'isTitle' => $isTitle ?? true, 'title' => $title ?? 'Chart Title', 'titleFontSize' => $titleFontSize ?? 22, 'titleColor' => $titleColor ?? '#fe6601', 'isSubtitle' => $isSubtitle ?? false, 'subtitle' => $subtitle ?? 'Chart Subtitle', 'subtitleFontSize' => $subtitleFontSize ?? 13, 'subtitleColor' => $subtitleColor ?? '#fbb040' ) );
 
         ob_start(); ?>
-        <div class='wp-block-b-chart-chart <?php echo 'align' . esc_attr( $align ); ?>' id='bChart-<?php echo esc_attr($cId) ?>' data-chart='<?php echo esc_attr($jsonData); ?>'>
-            <style><?php echo wp_kses($chartStyle::renderStyle(), []) ?></style>
+        <div class='wp-block-b-chart-chart <?php echo 'align' . esc_attr( $align ); ?>' id='bChart-<?php echo esc_attr($cId) ?>' data-chart='<?php echo esc_attr( $jsonData ); ?>'>
+            <style><?php echo wp_kses( $chartStyle::renderStyle(), [] ) ?></style>
 
             <div class='bChart'>
                 <canvas>Your browser does not support the canvas element.</canvas>
