@@ -140,7 +140,7 @@
         },
         "titleColor": {
             "type": "string",
-            "default": "#fe6601"
+            "default": "#4527a4"
         },
         "isSubtitle": {
             "type": "boolean",
@@ -156,7 +156,7 @@
         },
         "subtitleColor": {
             "type": "string",
-            "default": "#fbb040"
+            "default": "#8344c5"
         }
     },
     "supports": {
