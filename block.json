@@ -157,6 +157,10 @@
         "subtitleColor": {
             "type": "string",
             "default": "#8344c5"
+        },
+        "isDownload": {
+            "type": "boolean",
+            "default": false
         }
     },
     "supports": {

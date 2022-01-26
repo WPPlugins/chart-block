@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Chart Block
  * Description: Represent your data by symbols, such as bars, lines, or pie charts.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.3' );
+define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.4' );
 define( 'BCHART_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Generate Styles
@@ -80,23 +80,28 @@ class BChartBlock{
         $width = $width ?? '80%';
         $background = $background ?? [ 'color' => '#0000' ];
         $alignment = $alignment ?? 'center';
+        $isDownload = $isDownload ?? false;
 
         $chartStyle = new BChartStyleGenerator(); // Generate Styles
         $chartStyle::addStyle( "#bChart-$cId", [
             'text-align' => $alignment
         ] );
-        $chartStyle::addStyle( "#bChart-$cId .bChart", [
+        $chartStyle::addStyle( "#bChart-$cId .bChart, #bChart-$cId .downloadArea", [
             'width' => $width
         ] );
         $chartStyle::addStyle( "#bChart-$cId .bChart canvas", [
             $background['styles'] ?? 'background-color: #0000;' => ''
         ] );
 
-        $jsonData = wp_json_encode( [ 'data' => $data ?? '', 'type' => $type ?? 'line', 'textColor' => $textColor ?? '#666', 'gridLineColor' => $gridLineColor ?? '#0000001a', 'isTitle' => $isTitle ?? true, 'title' => $title ?? 'Chart Title', 'titleFontSize' => $titleFontSize ?? 22, 'titleColor' => $titleColor ?? '#4527a4', 'isSubtitle' => $isSubtitle ?? false, 'subtitle' => $subtitle ?? 'Chart Subtitle', 'subtitleFontSize' => $subtitleFontSize ?? 13, 'subtitleColor' => $subtitleColor ?? '#8344c5' ] );
+        $jsonData = wp_json_encode( [ 'data' => $data ?? '', 'type' => $type ?? 'line', 'textColor' => $textColor ?? '#666', 'gridLineColor' => $gridLineColor ?? '#0000001a', 'isTitle' => $isTitle ?? true, 'title' => $title ?? 'Chart Title', 'titleFontSize' => $titleFontSize ?? 22, 'titleColor' => $titleColor ?? '#4527a4', 'isSubtitle' => $isSubtitle ?? false, 'subtitle' => $subtitle ?? 'Chart Subtitle', 'subtitleFontSize' => $subtitleFontSize ?? 13, 'subtitleColor' => $subtitleColor ?? '#8344c5', 'isDownload' => $isDownload ] );
 
         ob_start(); ?>
         <div class='wp-block-b-chart-chart <?php echo 'align' . esc_attr( $align ); ?>' id='bChart-<?php echo esc_attr( $cId ) ?>' data-chart='<?php echo esc_attr( $jsonData ); ?>'>
             <style><?php echo wp_kses( $chartStyle::renderStyle(), [] ) ?></style>
+
+            <?php echo $isDownload ? "<div class='downloadArea'>
+                <div class='downloadChart'>Download Chart</div>
+            </div>" : ''; ?>
 
             <div class='bChart'>
                 <canvas>Your browser does not support the canvas element.</canvas>
