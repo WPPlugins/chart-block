@@ -118,11 +118,19 @@
             "type": "string",
             "default": "#666"
         },
-        "isGridLineX": {
+        "isXScale": {
             "type": "boolean",
             "default": true
         },
-        "isGridLineY": {
+        "isXGridLine": {
+            "type": "boolean",
+            "default": true
+        },
+        "isYScale": {
+            "type": "boolean",
+            "default": true
+        },
+        "isYGridLine": {
             "type": "boolean",
             "default": true
         },

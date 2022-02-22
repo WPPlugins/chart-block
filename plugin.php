@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Chart Block
  * Description: Represent your data by symbols, such as bars, lines, or pie charts.
- * Version: 1.0.5
+ * Version: 1.1.0
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.5' );
+define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.0' );
 define( 'BCHART_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Generate Styles
@@ -83,7 +83,7 @@ class BChartBlock{
             $background['styles'] ?? 'background-color: #0000;' => ''
         ] );
 
-        $jsonData = wp_json_encode( [ 'data' => $data, 'type' => $type, 'textColor' => $textColor, 'isGridLineX' => $isGridLineX, 'isGridLineY' => $isGridLineY, 'gridLineColor' => $gridLineColor, 'isTitle' => $isTitle, 'title' => $title, 'titleFontSize' => $titleFontSize, 'titleColor' => $titleColor, 'isSubtitle' => $isSubtitle, 'subtitle' => $subtitle, 'subtitleFontSize' => $subtitleFontSize, 'subtitleColor' => $subtitleColor, 'isDownload' => $isDownload ] );
+        $jsonData = wp_json_encode( [ 'data' => $data, 'type' => $type, 'textColor' => $textColor, 'isXScale' => $isXScale, 'isXGridLine' => $isXGridLine, 'isYScale' => $isYScale, 'isYGridLine' => $isYGridLine, 'gridLineColor' => $gridLineColor, 'isTitle' => $isTitle, 'title' => $title, 'titleFontSize' => $titleFontSize, 'titleColor' => $titleColor, 'isSubtitle' => $isSubtitle, 'subtitle' => $subtitle, 'subtitleFontSize' => $subtitleFontSize, 'subtitleColor' => $subtitleColor, 'isDownload' => $isDownload ] );
 
         ob_start(); ?>
         <div class='wp-block-b-chart-chart <?php echo 'align' . esc_attr( $align ); ?>' id='bChart-<?php echo esc_attr( $cId ) ?>' data-chart='<?php echo esc_attr( $jsonData ); ?>'>
