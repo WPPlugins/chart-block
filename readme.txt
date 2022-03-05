@@ -4,7 +4,7 @@ Donate link: https://gum.co/wpdonate/
 Tags: block, chart, charts, chart block, Gutenberg block
 Requires at least: 5.0+
 Tested up to: 5.9
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -109,6 +109,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.1 =
+* Reduce PHP Code
+
 = 1.1.0 =
 * Add option for show hide X or Y scales
 
@@ -133,6 +136,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+* Reduce PHP Code
 
 = 1.1.0 =
 * Add option for show hide X or Y scales

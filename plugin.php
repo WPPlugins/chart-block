@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Chart Block
  * Description: Represent your data by symbols, such as bars, lines, or pie charts.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.0' );
+define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.1' );
 define( 'BCHART_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Generate Styles
@@ -40,21 +40,12 @@ class BChartStyleGenerator {
 
 // Chart Block
 class BChartBlock{
-    protected static $_instance = null;
-
     function __construct(){
-        add_action( 'enqueue_block_assets', [$this, 'enqueue_block_assets'] );
+        add_action( 'enqueue_block_assets', [$this, 'enqueueBlockAssets'] );
         add_action( 'init', [$this, 'onInit'] );
     }
 
-    public static function instance(){
-        if( self::$_instance === null ){
-            self::$_instance = new self();
-        }
-        return self::$_instance;
-    }
-
-    function enqueue_block_assets(){ wp_enqueue_script( 'chartJS', BCHART_ASSETS_DIR . 'js/chart.min.js', [], '3.5.1', true ); }
+    function enqueueBlockAssets(){ wp_enqueue_script( 'chartJS', BCHART_ASSETS_DIR . 'js/chart.min.js', [], '3.5.1', true ); }
 
     function onInit() {
         wp_register_style( 'b-chart-chart-editor-style', plugins_url( 'dist/editor.css', __FILE__ ), [ 'wp-edit-blocks' ], BCHART_PLUGIN_VERSION ); // Backend Style
@@ -102,4 +93,4 @@ class BChartBlock{
         return ob_get_clean();
     } // Render
 }
-BChartBlock::instance();
+new BChartBlock;
