@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Chart Block
  * Description: Represent your data by symbols, such as bars, lines, or pie charts.
- * Version: 1.1.1
+ * Version: 1.1.2
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.1' );
+define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.2' );
 define( 'BCHART_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Generate Styles
@@ -68,7 +68,8 @@ class BChartBlock{
             'text-align' => $alignment
         ] );
         $chartStyle::addStyle( "#bChart-$cId .bChart, #bChart-$cId .downloadArea", [
-            'width' => $width
+            'width' => $width,
+            'height' => $height
         ] );
         $chartStyle::addStyle( "#bChart-$cId .bChart canvas", [
             $background['styles'] ?? 'background-color: #0000;' => ''
