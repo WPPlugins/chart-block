@@ -1,5 +1,5 @@
 <?php
 return [
-    'dependencies' => [ 'chartJS' ],
-    'version' => BCHART_PLUGIN_VERSION
+	'dependencies' => [ 'wp-element', 'chartJS' ],
+	'version' => BCHART_PLUGIN_VERSION
 ];
