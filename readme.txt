@@ -1,10 +1,10 @@
-=== Chart Block - Represent your data by chart===
+=== Chart Block - Represent your data by chart ===
 Contributors: abuhayat, charlescormier
-Donate link: https://gum.co/wpdonate/
+Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, chart, charts, chart block, Gutenberg block
-Requires at least: 5.0+
-Tested up to: 6.0
-Stable tag: 1.1.3
+Requires at least: 5.3+
+Tested up to: 6.4.3
+Stable tag: 1.1.4
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -25,16 +25,16 @@ This plugin can represent tabular numeric data, functions or some kinds of quali
 
 
 = How to use =
-- First install the Chart Block plugin
-- Add the Chart Block from the block category called "Widgets" in Gutenberg editor.
-- You can change block settings from the right side settings sidebar.
+- First, install the Chart Block plugin
+- Add the Chart Block from the block category called "Widgets" in the Gutenberg editor.
+- You can change block settings from the right-side settings sidebar.
 - Enjoy!
 
 * For Installation help click on Installation Tab
 
 
 = Feedback =
-- Liked that plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us]hare your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
 = ⭐ Check out the Parent Plugin of this plugin- =
@@ -44,15 +44,15 @@ This plugin can represent tabular numeric data, functions or some kinds of quali
 
 = ⭐ Check out our other WordPress Plugins- =
 
-🔥 **[Html5 Audio Player](https://audioplayerwp.com/)** – Best audio player plugin for WordPress.
+🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
 
-🔥 **[Html5 Video Player](https://wpvideoplayer.com/)** – Best video player plugin for WordPress.
+🔥 **[Html5 Video Player](https://bplugins.com/products/html5-video-player)** – Best video player plugin for WordPress.
 
-🔥 **[PDF Poster](http://pdfposter.com/)** – A fully-featured PDF Viewer Plugin for WordPress.
+🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[StreamCast](https://wordpress.org/plugins/streamcast)** – A fully-featured Radio Player Plugin for WordPress.
+🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
 
-🔥 **[3D Viewer](https://3d-viewer.bplugins.com/)** – Display interactive 3D models on the webs.
+🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
 
 
 == Installation ==
@@ -109,6 +109,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.4 =
+* Add translate feature
+
 = 1.1.3 =
 * Reduce PHP Code
 * Performance Improvement
@@ -123,10 +126,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Add option for show hide X or Y scales
 
 = 1.0.5 =
-* Add option for show hide grid lines
+* Add option for showing hide grid lines
 
 = 1.0.4 =
-* Add Download option for the chart
+* Add the download option for the chart
 
 = 1.0.3 =
 * Performance upgrade
@@ -135,8 +138,8 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Update theme and Colors
 
 = 1.0.1 =
-* Add option to change point size
-* Fix border size when hover
+* Add an option to change the point size
+* Fix border size when hovering
 
 = 1.0.0 =
 * Initial Release
@@ -144,6 +147,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Upgrade Notice ==
 
+= 1.1.4 =
+* Add translate feature
+
 = 1.1.3 =
 * Reduce PHP Code
 * Performance Improvement
@@ -158,10 +164,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Add option for show hide X or Y scales
 
 = 1.0.5 =
-* Add option for show hide grid lines
+* Add option for showing hide grid lines
 
 = 1.0.4 =
-* Add Download option for the chart
+* Add the download option for the chart
 
 = 1.0.3 =
 * Performance upgrade
@@ -170,8 +176,8 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Update theme and Colors
 
 = 1.0.1 =
-* Add option to change point size
-* Fix border size when hover
+* Add an option to change the point size
+* Fix border size when hovering
 
 = 1.0.0 =
 * Initial Release

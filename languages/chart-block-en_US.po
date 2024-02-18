@@ -1,0 +1,334 @@
+# Copyright (C) 2022 bPlugins LLC
+# This file is distributed under the GPLv3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Chart Block 1.1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/chart-block\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2022-07-17T05:08:16+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: chart-block\n"
+
+#. Plugin Name of the plugin
+msgid "Chart Block"
+msgstr ""
+
+#. Description of the plugin
+msgid "Represent your data by symbols, such as bars, lines, or pie charts."
+msgstr ""
+
+#. Author of the plugin
+msgid "bPlugins LLC"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://bplugins.com"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:434
+#: dist/editor.js:447
+msgid "Line"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:435
+msgid "Bar"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:436
+msgid "Pie"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:437
+msgid "Radar"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:438
+msgid "Doughnut"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:439
+msgid "Polar Area"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:443
+msgid "Circle"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:444
+msgid "Cross"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:445
+msgid "Cross Rot"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:446
+msgid "Dash"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:448
+msgid "Rect"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:449
+msgid "Rect Rounded"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:450
+msgid "Rect Rot"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:451
+msgid "Star"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:452
+msgid "Triangle"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:601
+msgid "Help"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:603
+msgid "Read Documentation"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:608
+msgid "Would you please rate us?"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:609
+msgid "We are new and we need your help to grow!🙏"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:615
+msgid "Add or Remove Datasets"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:620
+msgid "Remove this Dataset"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:629
+msgid "Add New Dataset"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:634
+msgid "Label:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:643
+msgid "Dataset Background Color"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:647
+msgid "Dataset Border Color"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:662
+msgid "Point Style:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:667
+#: dist/editor.js:670
+msgid "Remove"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:672
+#: dist/editor.js:675
+msgid "Duplicate"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:680
+msgid "Add Dataset Value"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:685
+msgid "Chart Settings"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:687
+msgid "Type:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:690
+msgid "Use single dataset value for 'Pie', 'Doughnut', and 'Polar Area'"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:692
+msgid "Width:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:694
+msgid "Height:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:696
+msgid "Background:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:698
+msgid "Text Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:700
+msgid "Show X Scale"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:702
+msgid "Show X Grid Line"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:704
+msgid "Show Y Scale"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:706
+msgid "Show Y Grid Line"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:708
+msgid "Grid Line Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:712
+msgid "Title & Subtitle Settings"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:714
+msgid "Show Title"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:717
+msgid "Title:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:721
+msgid "Title Font Size:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:724
+msgid "Title Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:728
+msgid "Show Subtitle"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:731
+msgid "Subtitle:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:735
+msgid "Subtitle Font Size:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:738
+msgid "Subtitle Color:"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:743
+msgid "Download Settings"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:744
+msgid "Download Button"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:751
+msgid "Chart in left"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:752
+msgid "Chart in center"
+msgstr ""
+
+#: dist/editor.js:1
+#: dist/editor.js:753
+msgid "Chart in right"
+msgstr ""
+
+#: block.json
+msgctxt "block title"
+msgid "Chart"
+msgstr ""
+
+#: block.json
+msgctxt "block description"
+msgid "Graphical representation for data visualization."
+msgstr ""
+
+#: block.json
+msgctxt "block keyword"
+msgid "charts"
+msgstr ""
+
+#: block.json
+msgctxt "block keyword"
+msgid "line charts"
+msgstr ""
+
+#: block.json
+msgctxt "block keyword"
+msgid "pie charts"
+msgstr ""

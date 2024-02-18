@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Chart Block
  * Description: Represent your data by symbols, such as bars, lines, or pie charts.
- * Version: 1.1.3
+ * Version: 1.1.4
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'BCHART_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.3' );
+define( 'BCHART_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.4' );
 define( 'BCHART_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Chart Block
@@ -42,8 +42,11 @@ class BChartBlock{
 	function render( $attributes ){
 		extract( $attributes );
 
+		$className = $className ?? '';
+		$bChartBlockClassName = 'wp-block-b-chart-chart ' . $className . ' align' . $align;
+
 		ob_start(); ?>
-		<div class='wp-block-b-chart-chart <?php echo 'align' . esc_attr( $align ); ?>' id='bChart-<?php echo esc_attr( $cId ) ?>' data-attributes='<?php echo esc_attr( wp_json_encode( $attributes ) ); ?>'></div>
+		<div class='<?php echo esc_attr( $bChartBlockClassName ); ?>' id='bChart-<?php echo esc_attr( $cId ) ?>' data-attributes='<?php echo esc_attr( wp_json_encode( $attributes ) ); ?>'></div>
 
 		<?php return ob_get_clean();
 	} // Render
