@@ -2,9 +2,9 @@
 Contributors: abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, chart, charts, chart block, Gutenberg block
-Requires at least: 5.3+
+Requires at least: 6.2+
 Tested up to: 6.4.3
-Stable tag: 1.1.4
+Stable tag: 1.1.5
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -109,6 +109,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.5 =
+* Performance Improvement
+
 = 1.1.4 =
 * Add translate feature
 
@@ -146,6 +149,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.5 =
+* Performance Improvement
 
 = 1.1.4 =
 * Add translate feature
