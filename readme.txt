@@ -1,10 +1,10 @@
-=== Chart Block - Represent your data by chart ===
-Contributors: abuhayat, charlescormier
+=== Chart Block – Visualize Data with Bar, Line, Pie Charts ===
+Contributors: bplugins, abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, chart, charts, chart block, Gutenberg block
 Requires at least: 6.2+
-Tested up to: 6.4.3
-Stable tag: 1.1.5
+Tested up to: 6.9
+Stable tag: 1.1.6
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -34,25 +34,27 @@ This plugin can represent tabular numeric data, functions or some kinds of quali
 
 
 = Feedback =
-- Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us]hare your feedback with us](mailto:support@bplugins.com 'Send feedback')
+- Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
-= ⭐ Check out the Parent Plugin of this plugin- =
+### Check out the Parent Plugin of this plugin-
 
-🔥 **[b Blocks](https://bblockswp.com/)** – Best gutenberg blocks collections for WordPress.
+[**B Blocks**](https://bblockswp.com) – A blocks collection and page building tool for Gutenberg.
 
 
-= ⭐ Check out our other WordPress Plugins- =
+### Check out our other WordPress Plugins-
 
-🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
+[**Html5 Video Player**](https://bplugins.com/products/html5-video-player/) – Display videos as single and playlist in multiple skins.
 
-🔥 **[Html5 Video Player](https://bplugins.com/products/html5-video-player)** – Best video player plugin for WordPress.
+[**PDF Poster**](https://bplugins.com/products/pdf-poster/) – Display/Embed PDF files with different styles.
 
-🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
+[**Html5 Audio Player**](https://bplugins.com/products/html5-audio-player/) – Listen audios with awesome visuals.
 
-🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
+[**StreamCast**](https://bplugins.com/products/streamcast-radio-player/) – Customizable radio player with different skins.
 
-🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
+[**3D Viewer**](https://bplugins.com/products/3d-viewer/) – Embed 3D models and 3D products with interaction.
+
+[**Advanced Post Block**](https://bplugins.com/products/advanced-post-block/) – Show posts and custom posts in different layouts.
 
 
 == Installation ==
@@ -109,46 +111,8 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
-= 1.1.5 =
-* Performance Improvement
-
-= 1.1.4 =
-* Add translate feature
-
-= 1.1.3 =
-* Reduce PHP Code
-* Performance Improvement
-
-= 1.1.2 =
-* Add option for height
-
-= 1.1.1 =
-* Reduce PHP Code
-
-= 1.1.0 =
-* Add option for show hide X or Y scales
-
-= 1.0.5 =
-* Add option for showing hide grid lines
-
-= 1.0.4 =
-* Add the download option for the chart
-
-= 1.0.3 =
-* Performance upgrade
-
-= 1.0.2 =
-* Update theme and Colors
-
-= 1.0.1 =
-* Add an option to change the point size
-* Fix border size when hovering
-
-= 1.0.0 =
-* Initial Release
-
-
-== Upgrade Notice ==
+= 1.1.6 =
+* **Fix:** Border Issue
 
 = 1.1.5 =
 * Performance Improvement
@@ -176,14 +140,14 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Add the download option for the chart
 
 = 1.0.3 =
-* Performance upgrade
+* Performance upgrade.
 
 = 1.0.2 =
-* Update theme and Colors
+* Update theme and Colors.
 
 = 1.0.1 =
-* Add an option to change the point size
-* Fix border size when hovering
+* Add an option to change the point size.
+* Fix border size when hovering.
 
 = 1.0.0 =
-* Initial Release
+* Initial Release.
