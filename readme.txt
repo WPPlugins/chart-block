@@ -1,78 +1,76 @@
-=== Chart Block – turn your data into clear visual stories ===
+=== Chart Block - Visualize Data with Bar, Line, Pie Charts ===
 Contributors: bplugins, abuhayat, shihabshamim
-Tags: block, chart, charts, chart block, gutenberg block
-Tested up to: 7.0
-Stable tag: 1.1.7
-Requires PHP: 7.4
-Requires at least: 6.5+
 Donate link: https://www.buymeacoffee.com/abuhayat
+Tags: block, chart, charts, chart block, Gutenberg block
+Requires at least: 6.5+
+Tested up to: 7.0
+Stable tag: 1.1.8
+Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Create responsive bar, line, pie, radar, gauge, heatmap, candlestick & funnel charts in Gutenberg with CSV/JSON import and PNG export .
+Represent your data by symbols, such as bars, lines, or pie charts.
 
 == Description ==
 
-**Turn raw numbers into beautiful, responsive charts your readers instantly understand – right inside the Gutenberg editor, no spreadsheet screenshots required.**
+This plugin can represent tabular numeric data, functions or some kinds of quality structure and provides different info.
 
-[**Live Demo**](https://bblockswp.com/demo/chart/) | [**Support**](https://bplugins.com/support/)
 
-### Why Chart Block?
+**[Live Demo]([Demos](https://bblockswp.com/demo/chart/)) | [Support](https://bplugins.com/support/)**
 
-Tables full of numbers make visitors skim. **Chart Block** turns tabular numeric data into clear visual stories – bar, pie, line, scatter, radar, gauge, heatmap, candlestick, funnel, stacked, and grouped bar charts – all rendered responsively on every device.
+== Key Features – Free Version  ==
+* **9+ Premium Chart Types:** Access advanced visualizations including **Bar, Pie, Line, Scatter, Rader, Gauge, Heatmap, Candlestick, Funnel, Stacked,** and **Grouped Bar** charts.
+* **Custom Dimensions:** Easily set the chart width and height for perfect layout integration.
 
-Enter data manually in the editor, or import large datasets from CSV or JSON files in seconds. Every chart is fully customizable: dimensions, pointer styles, grid lines, legends, typography, and even currency symbols for financial reporting. Visitors can export charts as high-resolution PNG images or download the underlying data as CSV/JSON.
+* **Visual Customization:**
+    - **Pointer Styles:** Choose from 10+ pointer styles (Circle, Cross, Star, Triangle, and more).
+    - **Pointer Size:** Customize pointer size and hover radius for better interactivity.
+    - **Grid Controls:** Set custom grid line colors and label colors to match your site's theme.
 
-You can easily switch a chart from one type to another, and a shortcode generator lets you place charts anywhere on your site – not just in block-based content.
+* **Advanced Data Management:**
+    - **CSV & JSON Import:** Effortlessly import large datasets directly from CSV or JSON files.
+    - **Export Capability:** Export your charts as high-resolution **PNG images** or download data in **CSV/JSON** formats.
+   - **Manual data:**Manual data entry and editing directly from the Gutenberg editor.
+    - **Advanced Typography:** Full control over Google Fonts, font weights, and responsive font sizes for titles, labels, and legends.
+    - **Custom Currency Support:** Add any currency symbol ($, €, £, etc.) and format data for global financial reporting.
+    - **Specialized Scales:** Custom color scales and diverging palettes for Heatmaps and multi-series charts.
 
-### Free Features
+* **Legend Options:** Control legend position (Top, Left, Bottom, Right) and customize label colors.
+* **Shortcode Support:** Use charts anywhere in your site using the easy-to-use shortcode generator.
+* **Responsive Design:** All charts are fully responsive and work perfectly on all devices.
+* **Priority Support:** Get direct access to our technical support team for fast troubleshooting and feature requests.
 
-- **9+ Chart Types:** Bar, Pie, Line, Scatter, Radar, Gauge, Heatmap, Candlestick, Funnel, Stacked, and Grouped Bar charts.
-- **Custom Dimensions:** Set the chart width and height for perfect layout integration.
-- **Pointer Styles:** Choose from 10+ pointer styles (Circle, Cross, Star, Triangle, and more) with custom size and hover radius.
-- **Grid Controls:** Set custom grid line colors and label colors to match your site's theme.
-- **CSV & JSON Import:** Effortlessly import large datasets directly from CSV or JSON files.
-- **Export Capability:** Export charts as high-resolution PNG images or download data in CSV/JSON formats.
-- **Manual Data Entry:** Enter and edit data directly in the Gutenberg editor.
-- **Advanced Typography:** Full control over Google Fonts, font weights, and responsive font sizes for titles, labels, and legends.
-- **Custom Currency Support:** Add any currency symbol ($, €, £, etc.) and format data for global financial reporting.
-- **Specialized Scales:** Custom color scales and diverging palettes for heatmaps and multi-series charts.
-- **Legend Options:** Control legend position (Top, Left, Bottom, Right) and customize label colors.
-- **Shortcode Support:** Use charts anywhere on your site with the easy shortcode generator.
-- **Responsive Design:** All charts work perfectly on all devices.
-- **Priority Support:** Direct access to our technical support team for fast troubleshooting and feature requests.
+== Pro Version – Unlock Premium  ==
+* **Advanced Controls:**  Segments Separate, Donut & Semi-circle mode.
+* **Professional Styling:** Toggle Legend, Grid & Axis for all charts.
+* **Enhanced Visuals:** Customize Point Styles, Fill Area, and Curve Types.
+* **Download Button:** Toggle show/hide for charts in the frontend UI.
+* **Animation Controls:** Full control over chart animations and speed.
+* **Advanced Typography:** Custom Google Fonts and multi-device sizing.
+* **Customization:** Currency Symbols and Advanced Data Editor.
 
-### Pro Version
+= Features =
+- **Fully Customizable**: All the options you need to arrange the showcase to your liking are available here.
+- **Different Types**: Chart block comes with different types, you can easily switch the type of chart.
 
-- **Advanced Controls:** Segments Separate, Donut & Semi-circle mode.
-- **Professional Styling:** Toggle Legend, Grid & Axis for all charts.
-- **Enhanced Visuals:** Customize Point Styles, Fill Area, and Curve Types.
-- **Download Button:** Toggle show/hide for charts in the front-end UI.
-- **Animation Controls:** Full control over chart animations and speed.
-- **Advanced Typography:** Custom Google Fonts and multi-device sizing.
-- **Customization:** Currency Symbols and Advanced Data Editor.
 
-### How to Use – Quick Start
+= How to use =
+- First, install the Chart Block plugin
+- Add the Chart Block from the block category called "Widgets" in the Gutenberg editor.
+- You can change block settings from the right-side settings sidebar.
+- Enjoy!
 
-1. Install and activate the **Chart Block** plugin.
-2. In the Gutenberg editor, add the **Chart Block** from the "Widgets" block category.
-3. Enter your data manually or import it from a CSV/JSON file.
-4. Adjust the chart type, colors, legend, and typography from the right-side settings sidebar.
-5. Publish – your chart is live and fully responsive.
+* For Installation help click on Installation Tab
 
-### Use Cases
 
-- **Business Reports:** Present revenue, growth, and KPI data with bar and line charts.
-- **Finance Sites:** Display market data with candlestick and gauge charts, complete with currency symbols.
-- **Marketing & Sales Pages:** Visualize funnels and comparisons that support your pitch.
-- **Education & Research:** Turn datasets into readable heatmaps, radar, and scatter charts.
-- **Bloggers & Journalists:** Back up stories with clean, exportable data visuals.
+= Feedback =
+- Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
-Did you like this plugin? Have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback').
 
 ### Check out the Parent Plugin of this plugin-
 
 [**B Blocks**](https://bblockswp.com) – A blocks collection and page building tool for Gutenberg.
+
 
 ### Check out our other WordPress Plugins-
 
@@ -87,93 +85,6 @@ Did you like this plugin? Have a feature request? [Please share your feedback wi
 [**3D Viewer**](https://bplugins.com/products/3d-viewer/) – Embed 3D models and 3D products with interaction.
 
 [**Advanced Post Block**](https://bplugins.com/products/advanced-post-block/) – Show posts and custom posts in different layouts.
-
-== Installation ==
-
-**From your WordPress dashboard (recommended):**
-
-1. Go to **Plugins → Add New**.
-2. Search for **"Chart Block"**.
-3. Click **Install Now**, then **Activate**.
-4. In the Gutenberg editor, search for the **Chart Block** and add it to any post or page.
-
-**Manual installation:**
-
-1. Download the **Chart Block** plugin (.zip file).
-2. Go to **Plugins → Add New** and click **Upload Plugin**.
-3. Choose the `chart-block.zip` file, click **Install Now**, then **Activate**.
-4. Alternatively, upload the plugin folder to the `/wp-content/plugins/` directory and activate it from the **Plugins** menu.
-
-== Frequently Asked Questions ==
-
-= Is Chart Block free? =
-Yes, Chart Block is a free Gutenberg block plugin. A Pro version with additional styling, animation, and data controls is also available.
-
-= What chart types can I create? =
-You can create Bar, Pie, Line, Scatter, Radar, Gauge, Heatmap, Candlestick, Funnel, Stacked, and Grouped Bar charts – and easily switch a chart from one type to another.
-
-= Can I import data from CSV or JSON files? =
-Yes. You can import large datasets directly from CSV or JSON files, or enter and edit data manually in the Gutenberg editor.
-
-= Can visitors download or export a chart? =
-Yes. Charts can be exported as high-resolution PNG images, and the underlying data can be downloaded in CSV or JSON format.
-
-= Can I use charts outside the block editor? =
-Yes. The built-in shortcode generator lets you place charts anywhere on your site.
-
-= Does it work with any WordPress theme? =
-Yes, it will work with any standard WordPress theme.
-
-= Can I change block settings? =
-Yes, you can change block settings from the Gutenberg block editor's right sidebar.
-
-= How many times can I reuse the block? =
-You can use the block unlimited times across your site.
-
-= Where can I get support? =
-You can post your questions on the [support forum here](https://wordpress.org/support/plugin/chart-block/).
-
-== Screenshots ==
-
-1. Bar Chart Preview
-2. Bar Chart Settings One
-3. Bar Chart Settings Two
-4. Bar Chart Settings Three
-5. Bar Chart Settings Four
-6. Pie Chart Preview
-7. Pie Chart Settings One
-8. Pie Chart Settings Two
-9. Line Chart Types: Multiline/Single
-10. Line Chart Settings One
-11. Line Chart Settings Two
-12. Line Chart Settings Three
-13. Scatter Chart Preview
-14. Scatter Chart Settings One
-15. Scatter Chart Settings Two
-16. Radar Chart Preview
-17. Radar Chart Settings One
-18. Radar Chart Settings Two
-19. Gauge Chart Types
-20. Gauge Chart Settings One
-21. Gauge Chart Settings Two
-22. Funnel Chart Types: Horizontal/ Vertical
-23. Funnel Chart Settings One
-24. Funnel Chart Settings Two
-25. Heatmap Chart Preview
-26. Heatmap Chart Settings One
-27. Heatmap Chart Settings Two
-28. Candlestick Chart Types: Candlestick/Hollow
-29. Candlestick Chart Types: HLC/OHLC
-30. Candlestick Chart Types: Heikin-Aswhi/Line
-31. Candlestick Chart Types: Area
-32. Candlestick Chart Settings One
-33. Candlestick Chart Settings Two
-34. Line Chart
-35. Bar Chart with Subtitle
-36. Pie Chart with Text, Background and Grid line color
-37. Rader Chart without Title
-38. Doughnut Chart
-39. Polar Area Chart
 
 == External Services ==
 
@@ -202,7 +113,97 @@ This plugin connects to the following external services from the admin dashboard
 * **Purpose:** Shared utility library providing admin dashboard components and common Gutenberg editor controls.
 * **External Services:** The library may connect to bPlugins, WordPress.org, and Freemius services for product data and checkout functionality. See full details: https://github.com/bPlugins/bpl-tools#external-requests--why-they-are-made
 
+== Installation ==
+
+= From Gutenberg Editor: =
+1. Go to the WordPress Block/Gutenberg Editor
+2. Search For **Chart Block**
+3. Click on the **Chart Block** to add the block
+
+= Download & Upload: =
+1. Download the **Chart Block** plugin (*.zip file*)
+2. In your admin area, go to the Plugins menu and click on **Add New**
+3. Click on **Upload Plugin** and choose the **`chart-block.zip`** file and click on **Install Now**
+4. Activate the plugin and Enjoy!
+
+= Manually: =
+1. Download and upload the **Chart Block** plugin to the **`/wp-content/plugins/`** directory
+2. Activate the plugin through the Plugins menu in WordPress
+
+
+== Frequently Asked Questions ==
+
+= Is Chart Block free? =
+
+Yes, Chart Block is a free Gutenberg block plugin.
+
+= Does it work with any WordPress theme? =
+
+Yes, it will work with any standard WordPress theme.
+
+= Can I change block settings? =
+
+Yes, you can change block settings from the Gutenberg block editor's right sidebar.
+
+= How many times can I reuse a block? =
+
+You can use unlimited times as you want.
+
+= Where can I get support? =
+
+You can post your questions on the [support forum here](https://wordpress.org/support/plugin/chart-block/)
+
+
+== Screenshots ==
+
+1. Bar Chart Preview
+2. Bar Chart Settings One
+3. Bar Chart Settings Two
+4. Bar Chart Settings Three
+5. Bar Chart Settings Four
+6. Pie Chart Preview
+7. Pie Chart Settings One
+8. Pie Chart Settings Two
+9. Line Chart Types: MultLine/Single
+10. Line Chart Settings One
+11. Line Chart Settings Two
+12. Line Chart Settings Three
+13. Scatter Chart Preview
+14. Scatter Chart Settings One
+15. Scatter Chart Settings Two
+16. Radar Chart Preview
+17. Radar Chart Settings One
+18. Radar Chart Settings Two
+19. Gauge Chart Types
+20. Gauge Chart Settings One
+21. Gauge Chart Settings Two
+22. Funnel Chart Types: Horizantal/ Vertical
+23. Funnel Chart Settings One
+24. Funnel Chart Settings Two
+25. Heatmap Chart Preview
+26. Heatmap Chart Settings One
+27. Heatmap Chart Settings Two
+28. Candlestick Chart Types: Candlestick/Hollow
+29. Candlestick Chart Types: HLC/OHLC
+30. Candlestick Chart Types: Heikin-Aswhi/Line
+31. Candlestick Chart Types: Area
+32. Candlestick Chart Settings One
+33. Candlestick Chart Settings Two
+34. Line Chart
+35. Bar Chart with Subtitle
+36. Pie Chart with Text, Background and Grid line color
+37. Rader Chart without Title
+38. Doughnut Chart
+39. Polar Area Chart
+
+
+
 == Changelog ==
+
+
+
+= 1.1.8 – 12 August 2026 =
+* Improved the admin dashboard UI.
 
 = 1.1.7 – 18 May 2026 =
 * Added New 9 Premium Chart block styles
@@ -250,7 +251,12 @@ This plugin connects to the following external services from the admin dashboard
 = 1.0.0 =
 * Initial Release.
 
+
 == Upgrade Notice ==
 
-= 1.1.7 =
+= 1.1.8 – 17 June 2026 =
+This version includes improved admin dashboard UI. Please update for the best experience.
+
+
+= 1.1.7 – 18 May 2026 =
 This version includes new premium styles, admin dashboard improvements, and shortcode support. Please update for the best experience.
