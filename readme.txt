@@ -4,12 +4,12 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, chart, charts, chart block, Gutenberg block
 Requires at least: 6.5+
 Tested up to: 7.1
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Represent your data by symbols, such as bars, lines, or pie charts.
+Represent your data by symbols, such as bars, lines,or pie charts.
 
 == Description ==
 
@@ -199,6 +199,8 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.2.1 – 17 November 2026 =
+* **Update**: Added Black Friday & Cyber Monday (BFCM) promotional banner.
 
 
 = 1.2.0 – 09 September 2026 =
