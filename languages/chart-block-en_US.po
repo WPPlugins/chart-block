@@ -1,314 +1,1776 @@
-# Copyright (C) 2024 bPlugins
+# Copyright (C) 2026 bPlugins
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Chart Block 1.1.6\n"
+"Project-Id-Version: Chart Block 1.2.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/chart-block\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-09-01T14:17:45+00:00\n"
+"POT-Creation-Date: 2026-12-02T03:17:02+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.8.1\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: chart-block\n"
 
 #. Plugin Name of the plugin
+#: plugin.php
+#: includes/class-chart-block-promo-banner.php:394
+#: includes/class-chart-block-promo-banner.php:398
 msgid "Chart Block"
 msgstr ""
 
 #. Description of the plugin
+#: plugin.php
 msgid "Represent your data by symbols, such as bars, lines, or pie charts."
 msgstr ""
 
 #. Author of the plugin
+#: plugin.php
 msgid "bPlugins"
 msgstr ""
 
 #. Author URI of the plugin
+#: plugin.php
 msgid "https://bplugins.com"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3616
-#: dist/editor.js:3629
+#. translators: %d: Lifetime discount percentage.
+#: includes/admin/Deal.php:93
+#, php-format
+msgid "up to %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: includes/admin/Deal.php:95
+#, php-format
+msgid "%d%%"
+msgstr ""
+
+#. translators: %d: Lifetime discount percentage.
+#: includes/admin/Deal.php:122
+#, php-format
+msgid "UP TO %d%%"
+msgstr ""
+
+#. translators: %d: Discount percentage.
+#: includes/admin/Deal.php:124
+#, php-format
+msgid "%d%% OFF"
+msgstr ""
+
+#: includes/admin/Deal.php:128
+msgid "Black Friday Deal"
+msgstr ""
+
+#: includes/admin/Deal.php:129
+msgid "Black Friday"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:23
+#: includes/class-chart-block-cpt.php:24
+msgid "Chart "
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:25
+msgid "Add New "
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:26
+msgid "Add New Chart"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:27
+msgid "Edit Chart"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:28
+msgid "Sorry, we couldn't find the Charts you are looking for."
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:29
+msgid "Search Charts"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:30
+msgid "New Chart"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:31
+msgid "Chart"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:32
+msgid "All Charts"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:33
+msgid "No Chart found in trash"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:34
+msgid "Chart updated"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:55
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:56
+msgid "Date"
+msgstr ""
+
+#: includes/class-chart-block-cpt.php:66
+#: build/admin-post.js:1
+msgid "Copy To Clipboard"
+msgstr ""
+
+#: includes/class-chart-block-options.php:60
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-chart-block-options.php:71
+msgid "All plugin data will be deleted when uninstalled."
+msgstr ""
+
+#: includes/class-chart-block-options.php:72
+msgid "Plugin data will be preserved when uninstalled."
+msgstr ""
+
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: includes/class-chart-block-promo-banner.php:416
+#, php-format
+msgid "Chart Block Biggest Black Friday Sale Is Live – Save %s!"
+msgstr ""
+
+#: includes/class-chart-block-promo-banner.php:428
+msgid "Create stunning, interactive charts with Bar, Line, Pie, and more! Visualize your data beautifully with customizable styles, advanced controls, and powerful data visualization features."
+msgstr ""
+
+#: includes/class-chart-block-promo-banner.php:440
+msgid "Advanced Chart Types"
+msgstr ""
+
+#: includes/class-chart-block-promo-banner.php:445
+msgid "Customizable Chart Styles"
+msgstr ""
+
+#: includes/class-chart-block-promo-banner.php:450
+msgid "Interactive Data Visualization"
+msgstr ""
+
+#: includes/class-chart-block-promo-banner.php:454
+msgid "Live Data Connecting (Google Sheets & WooCommerce Orders)"
+msgstr ""
+
+#: includes/class-chart-block-promo-banner.php:459
+msgid "Priority Support"
+msgstr ""
+
+#: includes/class-chart-block-promo-banner.php:472
+msgid "Unlock PRO Features →"
+msgstr ""
+
+#: includes/class-chart-block-promo-banner.php:482
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-chart-block-promo-banner.php:483
+msgid "Dismiss banner"
+msgstr ""
+
+#. translators: %s: The discount, e.g. "45%" or "up to 60%".
+#: plugin.php:93
+#, php-format
+msgid "Get Pro Now and Save %s in this BFCM!"
+msgstr ""
+
+#: plugin.php:103
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: build/admin-post.js:1
+msgid "Copied Successfully!"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Black Friday · Cyber Monday"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "You are on the free version. Upgrade at our lowest price of the year and unlock donut & semi-circle layouts, per-segment styling and device-based typography."
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Donut & Semi-circle Chart Layouts"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Turn pie charts into donut or semi-circle shapes"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Individual Segment Customization"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Style and separate each slice or segment"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Show/Hide Legend, Grid & Axis"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Clean, focused charts with one toggle each"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Area Fill & Curve Style Options"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Filled areas and smooth or stepped line curves"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Device-based Typography Controls"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Font sizes per desktop, tablet and mobile"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Powerful Data Management Editor"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Edit, reorder and format chart data with ease"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+#, js-format
+msgid "Sale ends %s. Prices are in USD."
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Failed to save setting."
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Delete Data on Uninstall"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "When enabled, all plugin data will be permanently deleted when you uninstall (delete) the plugin. This includes:"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "All shortcode posts (chart_block post type)"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Post view tracking data"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "⚠️ This action cannot be undone. Your data will be safe if you only deactivate the plugin."
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Are you sure? This will permanently delete all bChart shortcode posts and post view tracking data when the plugin is uninstalled."
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Data will be deleted on uninstall"
+msgstr ""
+
+#: build/admin/dashboard.js:1
+msgid "Data will be preserved on uninstall"
+msgstr ""
+
+#: build/index.js:2
+msgid "General"
+msgstr ""
+
+#: build/index.js:2
+msgid "Style"
+msgstr ""
+
+#: build/index.js:2
 msgid "Line"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3617
+#: build/index.js:2
 msgid "Bar"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3618
+#: build/index.js:2
 msgid "Pie"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3619
+#: build/index.js:2
 msgid "Radar"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3620
+#: build/index.js:2
 msgid "Doughnut"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3621
+#: build/index.js:2
 msgid "Polar Area"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3625
+#: build/index.js:2
 msgid "Circle"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3626
+#: build/index.js:2
 msgid "Cross"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3627
+#: build/index.js:2
 msgid "Cross Rot"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3628
+#: build/index.js:2
 msgid "Dash"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3630
+#: build/index.js:2
 msgid "Rect"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3631
+#: build/index.js:2
 msgid "Rect Rounded"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3632
+#: build/index.js:2
 msgid "Rect Rot"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3633
+#: build/index.js:2
 msgid "Star"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3634
+#: build/index.js:2
 msgid "Triangle"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3790
-msgid "Add or Remove Datasets"
+#: build/index.js:2
+msgid "Name :"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3795
+#: build/index.js:2
+msgid "Group :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Value :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Bubble Mode"
+msgstr ""
+
+#: build/index.js:2
+msgid "Bubble Size :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Label :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Duplicate this Point "
+msgstr ""
+
+#: build/index.js:2
+msgid "Remove this Point"
+msgstr ""
+
+#: build/index.js:2
+msgid "Add New Point"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axis Name :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Add New Axios"
+msgstr ""
+
+#: build/index.js:2
+msgid "Label"
+msgstr ""
+
+#: build/index.js:2
+msgid "Min Value"
+msgstr ""
+
+#: build/index.js:2
+msgid "Max Value"
+msgstr ""
+
+#: build/index.js:2
+msgid "Color"
+msgstr ""
+
+#: build/index.js:2
+msgid "❌ Missing data in file"
+msgstr ""
+
+#: build/index.js:2
+msgid "📁 Upload Data (CSV OR JSON):"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"...and %d more error(s)"
+msgstr ""
+
+#: build/index.js:2
+msgid "✅ JSON file successfully uploaded"
+msgstr ""
+
+#: build/index.js:2
+msgid "❌ No valid data found. All rows were skipped."
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"✅ CSV file loaded successfully\n"
+" %d valid rows have been imported\n"
+""
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"⚠️ %d rows were skipped.\n"
+"%s"
+msgstr ""
+
+#: build/index.js:2
+msgid "❌ Upload CSV or JSON files only"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" must contain text (e.g. \"New Product\")"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: missing required \"%2$s\" property"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" must be a number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" must be a valid string"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" (\"%3$s\") is not a valid color"
+msgstr ""
+
+#: build/index.js:2
+msgid "JSON root must be an array"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Missing required columns: %s"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: label must contain text (e.g. 'New Product')"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: value must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: Invalid CSS color"
+msgstr ""
+
+#: build/index.js:2
+msgid "Bar Chart Type"
+msgstr ""
+
+#: build/index.js:2
+msgid "Width :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Height(Px) :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Bar Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Choose Orientation"
+msgstr ""
+
+#: build/index.js:2
+msgid "Chart Title Show/Hide"
+msgstr ""
+
+#: build/index.js:2
+msgid "Chart Title :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Sub Title Name :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axios Show/Hide"
+msgstr ""
+
+#: build/index.js:2
+msgid "X Axis Label :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Y Axis Label :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Value Show/Hide, Value Format, Grid Show/Hide, Legend Show/Hide, Show Download Button are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Bar Chart Data"
+msgstr ""
+
+#: build/index.js:2
+msgid ""
+"❌ Missing data in file:\n"
+"Example fields: label, value, color \n"
+"New Product, 50, #f63b95ff "
+msgstr ""
+
+#: build/index.js:2
+msgid "Invalid JSON object format."
+msgstr ""
+
+#: build/index.js:2
+msgid "Use object format: { categories: [], series: [], dataPoints: [] }"
+msgstr ""
+
+#: build/index.js:2
+msgid "Or use row-array format: [{ \"category\":\"January\", \"series\":\"Electronics\", \"value\":30, \"color\":\"#3b82f6\" }]"
+msgstr ""
+
+#: build/index.js:2
+msgid "Invalid JSON root. Use an object or an array."
+msgstr ""
+
+#: build/index.js:2
+msgid "categories array should not be empty."
+msgstr ""
+
+#: build/index.js:2
+msgid "series array should not be empty."
+msgstr ""
+
+#: build/index.js:2
+msgid "JSON row array is empty."
+msgstr ""
+
+#: build/index.js:2
+msgid "CSV is empty"
+msgstr ""
+
+#: build/index.js:2
+msgid "Missing required columns. Use: category, series, value, color"
+msgstr ""
+
+#: build/index.js:2
+msgid "Missing data in file. Example columns: category, series, value, color. Example row: January, Electronics, 30, #3b82f6"
+msgstr ""
+
+#: build/index.js:2
 msgid "Remove this Dataset"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3804
+#: build/index.js:2
+msgid "Duplicate this Dataset"
+msgstr ""
+
+#: build/index.js:2
+msgid "Duplicate Category"
+msgstr ""
+
+#: build/index.js:2
 msgid "Add New Dataset"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3809
-msgid "Label:"
+#: build/index.js:2
+msgid "Series Name :"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3818
-msgid "Dataset Background Color"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:3822
-msgid "Dataset Border Color"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:3843
-msgid "Point Style:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:3848
-#: dist/editor.js:3851
+#: build/index.js:2
 msgid "Remove"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3853
-#: dist/editor.js:3856
+#: build/index.js:2
 msgid "Duplicate"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3861
+#: build/index.js:2
+msgid "Add New Series"
+msgstr ""
+
+#: build/index.js:2
+msgid "Group Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Width(%) :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Title Name :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Stack Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Add or Remove Datasets"
+msgstr ""
+
+#: build/index.js:2
+msgid "Label:"
+msgstr ""
+
+#: build/index.js:2
+msgid "Dataset Background Color"
+msgstr ""
+
+#: build/index.js:2
+msgid "Dataset Border Color"
+msgstr ""
+
+#: build/index.js:2
+msgid "Point Style:"
+msgstr ""
+
+#: build/index.js:2
 msgid "Add Dataset Value"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3866
+#: build/index.js:2
 msgid "Chart Settings"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3868
+#: build/index.js:2
 msgid "Type:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3871
+#: build/index.js:2
 msgid "Use single dataset value for 'Pie', 'Doughnut', and 'Polar Area'"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3873
+#: build/index.js:2
 msgid "Width:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3875
+#: build/index.js:2
 msgid "Height:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3877
+#: build/index.js:2
 msgid "Background:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3879
+#: build/index.js:2
 msgid "Text Color:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3881
+#: build/index.js:2
 msgid "Show X Scale"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3883
+#: build/index.js:2
 msgid "Show X Grid Line"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3885
+#: build/index.js:2
 msgid "Show Y Scale"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3887
+#: build/index.js:2
 msgid "Show Y Grid Line"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3889
+#: build/index.js:2
 msgid "Grid Line Color:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3893
+#: build/index.js:2
 msgid "Title & Subtitle Settings"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3894
+#: build/index.js:2
 msgid "Show Title"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3897
+#: build/index.js:2
 msgid "Title:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3901
+#: build/index.js:2
 msgid "Title Font Size:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3904
+#: build/index.js:2
 msgid "Title Color:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3907
+#: build/index.js:2
 msgid "Show Subtitle"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3910
+#: build/index.js:2
 msgid "Subtitle:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3914
+#: build/index.js:2
 msgid "Subtitle Font Size:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3917
+#: build/index.js:2
 msgid "Subtitle Color:"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3922
+#: build/index.js:2
 msgid "Download Settings"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3923
+#: build/index.js:2
 msgid "Download Button"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3930
+#: build/index.js:2
+msgid "Pie Chart Header"
+msgstr ""
+
+#: build/index.js:2
+msgid "Pie Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Size"
+msgstr ""
+
+#: build/index.js:2
+msgid "Start Angle :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Border Spacing :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Label Position :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Segments Separate :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Distance :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Legend Show/Hide, Value Format, Semi Circle Mode, Legend Show/Hide, Donut Mode Show/Hide, Show Download Button are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Pie Chart Data"
+msgstr ""
+
+#: build/index.js:2
+msgid "Line Chart Type"
+msgstr ""
+
+#: build/index.js:2
+msgid "Legend Show/Hide, Show Download Button are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Mult Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Line Style :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Line Width :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Curve Type :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Tension :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Point Style, Point Size, Fill Area are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Simple Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Line Color, Curve Type, Point Style, Point Size, Fill Area are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Single Chart Data"
+msgstr ""
+
+#: build/index.js:2
+msgid "Scatter Chart Header"
+msgstr ""
+
+#: build/index.js:2
+msgid "Title Show/Hide"
+msgstr ""
+
+#: build/index.js:2
+msgid "Sub Title Show/Hide"
+msgstr ""
+
+#: build/index.js:2
+msgid "Y Axis Label, X Axis Label, Legend Show/Hide, Show Download Button are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Scatter Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Point Style :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Point Size :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Show Line, Grid Line (Y), Grid Line(x) are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: Properties must be exactly [%s]"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Column %d: \"name\" must be text (e.g. \"Product A\")"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: \"data\" must be an array"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: 'x' must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: 'y' must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: size must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: \"label\" must contain text"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"%s:\n"
+"\n"
+"\"singleColor\" must be a valid hex (#fff/#ffffff), rgb/rgba, or named color"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: \"singleColor\" field is required"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"Column \"%s\":\n"
+"\n"
+"color must be a valid hex, rgb, rgba or named color"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Column \"%s\": \"color\" field is required"
+msgstr ""
+
+#: build/index.js:2
+msgid "✅JSON file successfully upload"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Missing required column(s): %s"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"CSV header column(s) must be exactly:\n"
+"%s"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: Column count mismatch. Expected %d values but got %d"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"name\"text is missing in row"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"name\" must contain letters (e.g: Product A), not just numbers"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"color\" field is required"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"color\" must be a valid hex (#fff/#ffffff), rgb/rgba, or named color"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"x\" and \"y\" fields must be valid numbers (e.g.: 70, 80)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"size\" field is required and must be a number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"size\" must be a valid number (e.g., 1.5/5)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"label\" text is missing in row"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"label\"  must be text like (iPhone), not a number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"label\" must contain letters (e.g., \"iPhone60\" is OK, but \"60\" is not)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"singleColor\" field is required"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid ""
+"\n"
+"Row %d: \"singleColor\" must be a valid hex (#fff/#ffffff), rgb/rgba, or named color"
+msgstr ""
+
+#: build/index.js:2
+msgid "Radar Chart Header"
+msgstr ""
+
+#: build/index.js:2
+msgid "Sub Title  :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Show Download Button are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Radar Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Size :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Rotation (Deg) :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Polygon Fill"
+msgstr ""
+
+#: build/index.js:2
+msgid "Angular Grid Lines, Radial Grid Lines, Grid Lines are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Radar Chart Data"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" must be a string"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" cannot be empty"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: missing required \"%2$s\" property in the JSON file"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" (\"%3$s\") is not a valid color (use hex, rgb, rgba or color name)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" must be an array"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s[%3$s]\" axis must be a string"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s[%3$s]\" axis cannot be empty"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s[%3$s]\" missing \"axis\""
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s[%3$s]\" value cannot be empty"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s[%3$s]\" value must be a number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s[%3$s]\" missing \"value\""
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" and \"%3$s\" length must be equal"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: Invalid name (name is required)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: Invalid color"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: Invalid axiosData (axis name is required)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: value must be a number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "N.B: Group \"%s\" skipped because it has less than 2 data points."
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "...and %d more error(s)"
+msgstr ""
+
+#: build/index.js:2
+msgid "✅ CSV file loaded successfully"
+msgstr ""
+
+#: build/index.js:2
+msgid "Gauge Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Gauge Type:"
+msgstr ""
+
+#: build/index.js:2
+msgid "Needle Style:"
+msgstr ""
+
+#: build/index.js:2
+msgid "MinValue:"
+msgstr ""
+
+#: build/index.js:2
+msgid "MaxValue:"
+msgstr ""
+
+#: build/index.js:2
+msgid "Animate Needle/Value, Actual Value, Value Format, Show Value, Show Download Button are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Gauge Chart Data"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: \"min\" must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: \"max\" must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "%s: \"color\" must be a valid hex, rgb/rgba, or named color"
+msgstr ""
+
+#: build/index.js:2
+msgid "JSON data must be an array"
+msgstr ""
+
+#: build/index.js:2
+msgid "JSON file successfully upload"
+msgstr ""
+
+#: build/index.js:2
+msgid "CSV file is empty"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: Column count mismatch. Expected %d values but got %d"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: \"color\" must be a valid hex (#fff/#ffffff), rgb/rgba, or named color"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: \"max\" must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: \"min\" must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: \"label\" must contain text"
+msgstr ""
+
+#: build/index.js:2
+msgid "No valid data found. All rows were skipped."
+msgstr ""
+
+#: build/index.js:2
+msgid "CSV file loaded successfully"
+msgstr ""
+
+#: build/index.js:2
+msgid "Upload CSV or JSON files only"
+msgstr ""
+
+#: build/index.js:2
+msgid ""
+"Missing data in file:\n"
+"Example column: min, max, color, label\n"
+"0, 30, #ef4444, Low"
+msgstr ""
+
+#: build/index.js:2
+msgid "Funnel Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Funnel Down Text"
+msgstr ""
+
+#: build/index.js:2
+msgid "Orientation"
+msgstr ""
+
+#: build/index.js:2
+msgid "Show Labels, Show Percentages, Funnel Gap, Neck Width(%), Show Download Button are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Funnel Chart Stages"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" must contain text (e.g. \"Mon\")"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" must contain text (e.g. \"Jan\")"
+msgstr ""
+
+#: build/index.js:2
+msgid "JSON data must be an array or an object containing a columnBarData array"
+msgstr ""
+
+#: build/index.js:2
+msgid "Heatmap Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Cell Shape"
+msgstr ""
+
+#: build/index.js:2
+msgid "Cell Spacing"
+msgstr ""
+
+#: build/index.js:2
+msgid "Show X Axis"
+msgstr ""
+
+#: build/index.js:2
+msgid "Show Y Axis"
+msgstr ""
+
+#: build/index.js:2
+msgid "Animate Cells"
+msgstr ""
+
+#: build/index.js:2
+msgid "Show Values, Value Format, Show Legend, Color Scale, Show Download Button are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Heatmap Data"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: label must contain text (e.g. 'Mon')"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: group must contain text (e.g. 'Jan')"
+msgstr ""
+
+#: build/index.js:2
+msgid ""
+"❌ Missing data in file:\n"
+"Example fields: label, group, value\n"
+"Mon, Jan, 12"
+msgstr ""
+
+#: build/index.js:2
+msgid "Date :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Open :"
+msgstr ""
+
+#: build/index.js:2
+msgid "High :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Low :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Close :"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: \"%2$s\" (\"%3$s\") is not a valid date (e.g. \"2026-03-01\")"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: missing required \"%2$s\" (date) property"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: missing required \"%2$s\" (open) property"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: missing required \"%2$s\" (high) property"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: missing required \"%2$s\" (low) property"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: missing required \"%2$s\" (close) property"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: high (%2$s) must be >= low (%3$s)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: high (%2$s) must be >= open (%3$s) and close (%4$s)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %1$s: low (%2$s) must be <= open (%3$s) and close (%4$s)"
+msgstr ""
+
+#: build/index.js:2
+msgid "Candlestick Chart Settings"
+msgstr ""
+
+#: build/index.js:2
+msgid "Chart Type"
+msgstr ""
+
+#: build/index.js:2
+msgid "Up Candle Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Down Candle Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Width (%):"
+msgstr ""
+
+#: build/index.js:2
+msgid "Height (Px):"
+msgstr ""
+
+#: build/index.js:2
+msgid "Show Stats, Show Grids, Currency Symbol, Show Download Button are available in Premium Version."
+msgstr ""
+
+#: build/index.js:2
+msgid "Candlestick Chart Data"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: \"d\" must be a valid date (e.g. \"2026-03-01\")"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: \"o\" (open) must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: \"h\" (high) must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: \"l\" (low) must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: \"c\" (close) must be a valid number"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: high (%s) must be >= low (%s)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: high (%s) must be >= open (%s) and close (%s)"
+msgstr ""
+
+#: build/index.js:2
+#, js-format
+msgid "Row %d: low (%s) must be <= open (%s) and close (%s)"
+msgstr ""
+
+#: build/index.js:2
+msgid ""
+"❌ Missing data in file:\n"
+"Example fields: d, o, h, l, c\n"
+"2026-03-01, 150, 155, 148, 152"
+msgstr ""
+
+#: build/index.js:2
+msgid "Live Data Hub"
+msgstr ""
+
+#: build/index.js:2
+msgid "If you change a style/text and save it, then switch to another style, and then switch back to that style, you may temporarily revert to the default style/text state. However, these saved changes are not lost and will be restored when the page is reloaded."
+msgstr ""
+
+#: build/index.js:2
+msgid "Bar Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "Bg Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Heading Title Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Heading Title Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Sub Title Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Sub Title Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Grid Line Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axis line Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axis Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axis Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Text Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Text Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Radius :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Group Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "Title Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Title Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Label Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Label Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axis Line Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Stack Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "Candlestick Style"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axis Text Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Stat Bg Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Stat Text Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Stat Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Stat Value Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Funnel Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "Legend Text Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Legend Text Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Legend Value Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Legend Value Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Drop Rate Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Drop Rate Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Gauge Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "Actual Value Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Actual Value Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Heatmap Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axis Label Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axis Label Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Cell Value Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Cell Value Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Mult Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "ToolsTip Line Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Please check the frontend to view the output."
+msgstr ""
+
+#: build/index.js:2
+msgid "Simple Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "Pie Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "Legend Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Legend Typography :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Legend Bg Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Radar Chart Styles"
+msgstr ""
+
+#: build/index.js:2
+msgid "Axis Grid Color :"
+msgstr ""
+
+#: build/index.js:2
+msgid "Scatter Chart Styles"
+msgstr ""
+
+#: build/index.js:2
 msgid "Chart in left"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3931
+#: build/index.js:2
 msgid "Chart in center"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:3932
+#: build/index.js:2
 msgid "Chart in right"
 msgstr ""
 
-#: inc/block.json
+#: build/block.json
 msgctxt "block title"
 msgid "Chart"
 msgstr ""
 
-#: inc/block.json
+#: build/block.json
 msgctxt "block description"
 msgid "Graphical representation for data visualization."
 msgstr ""
 
-#: inc/block.json
+#: build/block.json
 msgctxt "block keyword"
 msgid "charts"
 msgstr ""
 
-#: inc/block.json
+#: build/block.json
 msgctxt "block keyword"
 msgid "line charts"
 msgstr ""
 
-#: inc/block.json
+#: build/block.json
 msgctxt "block keyword"
 msgid "pie charts"
 msgstr ""

@@ -8,13 +8,7 @@ if ( ! class_exists( 'chart_PromoBanner' ) ) {
 
     class chart_PromoBanner {
 
-        const DISMISSED_KEY   = 'chart_promo_banner_dismissed_permanent';
-        const EXPIRATION_DATE = '2026-12-05 23:59:59';
-
-        /**
-         * Chart Block pricing URL.
-         */
-        const COUPON_URL = 'https://bplugins.com/products/chart-block/pricing/?utm_source=admin&utm_medium=dashboard&utm_campaign=bfcm2026';
+        const DISMISSED_KEY = 'chart_promo_banner_dismissed_permanent';
 
         public function __construct() {
 
@@ -24,7 +18,7 @@ if ( ! class_exists( 'chart_PromoBanner' ) ) {
         }
 
         /* ---------------------------------------------------------
-         * Screen, Expiration, Dismissal & Pro Helpers
+         * Screen, Sale & Dismissal Helpers
          * --------------------------------------------------------- */
 
         /**
@@ -65,36 +59,22 @@ if ( ! class_exists( 'chart_PromoBanner' ) ) {
         }
 
         /**
-         * Check whether the promotional campaign has expired.
-         */
-        private function is_expired(): bool {
-
-            $expiry_timestamp = strtotime( self::EXPIRATION_DATE );
-
-            $current_time = current_time( 'timestamp' );
-
-            return $current_time > $expiry_timestamp;
-        }
-
-        /**
          * Determine whether the banner should be skipped.
          */
         private function should_skip(): bool {
 
+            // Hide when the sale has ended or the site is on Pro.
+            if ( ! \ChartBlock\Admin\Deal::isActive() ) {
+                return true;
+            }
+
+            // Not on the sale page itself.
+            if ( isset( $_GET['page'] ) && \ChartBlock\Admin\Deal::SLUG === sanitize_key( wp_unslash( $_GET['page'] ) ) ) {
+                return true;
+            }
+
             // Only show inside Chart Block admin screens.
             if ( ! $this->is_plugin_screen() ) {
-                return true;
-            }
-
-            // Hide after December 5, 2026.
-            if ( $this->is_expired() ) {
-                return true;
-            }
-
-            // Hardcoded Free version check.
-            $is_premium = false;
-
-            if ( $is_premium ) {
                 return true;
             }
 
@@ -396,7 +376,7 @@ if ( ! class_exists( 'chart_PromoBanner' ) ) {
                 return;
             }
 
-            $coupon_url = esc_url( self::COUPON_URL );
+            $deal_url = \ChartBlock\Admin\Deal::url();
 
             // Chart Block WordPress.org icon.
             $icon_url = 'https://ps.w.org/chart-block/assets/icon.svg';
@@ -430,9 +410,12 @@ if ( ! class_exists( 'chart_PromoBanner' ) ) {
 
                             <span>
                                 <?php
-                                esc_html_e(
-                                    'Chart Block Biggest Black Friday Sale Is Live – Save Up to 45%!',
-                                    'chart-block'
+                                echo esc_html(
+                                    sprintf(
+                                        /* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+                                        __( 'Chart Block Biggest Black Friday Sale Is Live – Save %s!', 'chart-block' ),
+                                        \ChartBlock\Admin\Deal::offText()
+                                    )
                                 );
                                 ?>
                             </span>
@@ -483,9 +466,7 @@ if ( ! class_exists( 'chart_PromoBanner' ) ) {
                     <!-- CTA Button -->
 
                     <a
-                        href="<?php echo $coupon_url; ?>"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href="<?php echo esc_url( $deal_url ); ?>"
                         class="chart-btn-cta"
                     >
                         <?php esc_html_e( 'Unlock PRO Features →', 'chart-block' ); ?>

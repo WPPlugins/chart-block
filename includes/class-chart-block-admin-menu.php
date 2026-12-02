@@ -50,7 +50,7 @@ if ( ! class_exists( 'ChartBlock_Admin_Menu' ) ) {
 
 
 		public function chart_block_enqueue_admin_scripts( $screen ) {
-			if ( $screen === 'chart_block_page_block-dashboard' ) {
+			if ( in_array( $screen, [ 'chart_block_page_block-dashboard', 'chart_block_page_' . \ChartBlock\Admin\Deal::SLUG ], true ) ) {
 				wp_enqueue_style( 'chart-block-admin-dashboard-style', CHART_BLOCK_DIR_URL . 'build/admin/dashboard.css', [], CHART_BLOCK_VERSION );
 
 				// Take the dependency list from the generated asset file so every

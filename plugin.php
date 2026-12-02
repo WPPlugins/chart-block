@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Chart Block
  * Description: Represent your data by symbols, such as bars, lines, or pie charts.
- * Version: 1.2.1
+ * Version: 1.2.2
  * Requires at least: 6.5
  * Tested up to: 7.1
  * Requires PHP: 7.4
@@ -24,7 +24,7 @@ if ( function_exists( 'chart_block_fs' ) ) {
 else {
     // Constant
     // নতুন কনস্ট্যান্ট (New Prefix)
-    define( 'CHART_BLOCK_VERSION',  ( defined( 'WP_DEBUG' ) && WP_DEBUG ) ? time() : '1.2.1' ); 
+    define( 'CHART_BLOCK_VERSION',  ( defined( 'WP_DEBUG' ) && WP_DEBUG ) ? time() : '1.2.2' ); 
     define( 'CHART_BLOCK_DIR_URL', plugin_dir_url( __FILE__ ) );
     define( 'CHART_BLOCK_DIR_PATH', plugin_dir_path( __FILE__ ) );
 
@@ -79,14 +79,28 @@ else {
     // ... Your plugin's main file logic ...
     require_once BCHART_DIR_PATH . 'includes/class-chart-block-dependencies.php';
     require_once BCHART_DIR_PATH . 'includes/class-chart-block-promo-banner.php';
+    require_once CHART_BLOCK_DIR_PATH . 'includes/admin/Deal.php';
     new ChartBlock_Dependencies();
         function cbpluginActionLinks( $links, $file ) {
     if ( plugin_basename( __FILE__ ) === $file ) {
+        if ( \ChartBlock\Admin\Deal::isActive() ) {
+            $links['bfcm-deal'] = sprintf(
+                '<a href="%s" style="%s">%s</a>',
+                esc_url( \ChartBlock\Admin\Deal::url() ),
+                'color: #dc2626; font-weight: 700;',
+                sprintf(
+                    /* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+                    __( 'Get Pro Now and Save %s in this BFCM!', 'chart-block' ),
+                    \ChartBlock\Admin\Deal::offText()
+                )
+            );
+
+            return $links;
+        }
+
         $goProLink = 'https://bplugins.com/products/chart-block/pricing/?utm_source=admin&utm_medium=plugins&utm_campaign=bfcm2026';
 
-        $linkText = ( current_time( 'Y-m-d' ) > '2026-12-05' )
-            ? __( 'Upgrade to Pro', 'chart-block' )
-            : __( 'Upgrade to Pro & Save Up to 45% This Black Friday!', 'chart-block' );
+        $linkText = __( 'Upgrade to Pro', 'chart-block' );
 
         $links['help-and-demos'] = sprintf(
             '<a href="%s" target="_blank" rel="noopener noreferrer" style="%s">%s</a>',
